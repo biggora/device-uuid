@@ -1,4 +1,5 @@
 [![npm version](https://img.shields.io/npm/v/device-uuid.svg)](https://www.npmjs.com/package/device-uuid)
+[![npm downloads](https://img.shields.io/npm/dw/device-uuid.svg)](https://www.npmjs.com/package/device-uuid)
 [![CI](https://img.shields.io/github/actions/workflow/status/biggora/device-uuid/ci.yml?branch=master)](https://github.com/biggora/device-uuid/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -440,6 +441,10 @@ When using advanced fingerprinting:
 - Obtain appropriate consent when required
 - Provide a way to opt-out
 - Consider using the `minimal` preset for basic identification only
+
+## Contributing
+
+Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for bug-report details, pull-request expectations, code style, and validation commands.
 
 ## License
 

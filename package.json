@@ -78,7 +78,8 @@
   },
   "overrides": {
     "esbuild": "0.28.1",
-    "vite": "7.3.7"
+    "vite": "7.3.7",
+    "qs": "6.16.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -88,20 +89,20 @@
     "@types/node": "^24.9.2",
     "@types/react": "^19.2.10",
     "@types/react-dom": "^19.2.3",
-    "@typescript-eslint/eslint-plugin": "^8.46.2",
-    "@typescript-eslint/parser": "^8.46.2",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "@vitejs/plugin-react": "^5.1.2",
-    "@vitest/coverage-v8": "^5.0.2",
-    "eslint": "^10.8.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
     "happy-dom": "^21.0.4",
     "http-server": "^14.1.1",
     "prettier": "^3.6.2",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "rimraf": "^6.0.1",
+    "rimraf": "^6.1.4",
     "tsup": "^8.5.0",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.46.2",
-    "vitest": "^5.0.2"
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
   }
 }

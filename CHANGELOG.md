@@ -5,6 +5,28 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.7] - 2026-12-10
+
+### Changed
+
+- Remediated critical and high development dependency vulnerabilities and synchronized dependency metadata.
+
+## [3.0.6] - 2026-09-25
+
+### Fixed
+
+- Kept advanced fingerprint UUID ordering deterministic.
+
+### Changed
+
+- Updated development dependencies and validation for the Vitest 5 toolchain.
+
+## [3.0.5] - 2026-08-14
+
+### Changed
+
+- Remediated dependency advisories and adjusted benchmark thresholds for the updated test environment.
+
 ## [3.0.4] - 2026-06-30
 
 ### Changed

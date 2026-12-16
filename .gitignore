@@ -43,7 +43,6 @@ lerna-debug.log*
 # Misc
 *.gz
 .cache/
-AGENTS.md
 QWEN.md
 /playwright-report/
 /test-results/

@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- **`getDeviceId()`** - helper that returns a device UUID in the browser and `null` on Node/SSR
+- **AI-agent docs** - `llms.txt` and `docs/USAGE-FOR-AGENTS.md`, shipped in the npm package
+- **Examples** - Next.js client component, Vite, and Node user-agent parsing
+- **`npm run sync:github`** - syncs GitHub description and topics with `package.json`
+
+### Changed
+
+- **Package metadata** - new `description` and `keywords`; `files` now includes the docs above
+- **Docs** - SSR guidance, comparison table, JSDoc remarks on `get()` and `getAsync()`
+
 ## [3.0.8] - 2026-12-16
 
 ### Changed

@@ -1,0 +1,26 @@
+# device-uuid
+
+> Browser device fingerprint and UUID generator for JavaScript/TypeScript. Zero dependencies, sync and async API, opt-in canvas/WebGL/audio/font fingerprinting, user-agent parsing, bot detection. Browser-only: call it on the client, not on the server.
+
+Install: `npm install device-uuid`. Formats: ESM, CJS, browser IIFE (`device-uuid/browser`). Types included.
+
+Quick start: `import { getDeviceId } from 'device-uuid'; const id = await getDeviceId('standard');` returns a UUID string in the browser and `null` on Node/SSR.
+
+## Docs
+
+- [Usage guide for AI agents](https://github.com/biggora/device-uuid/blob/master/docs/USAGE-FOR-AGENTS.md): when to use it, imports per environment, SSR rule, recipes, troubleshooting
+- [README](https://github.com/biggora/device-uuid/blob/master/README.md): overview, API reference, presets, privacy
+- [API reference](https://github.com/biggora/device-uuid/blob/master/docs/API.md): classes and types
+- [Browser limitations](https://github.com/biggora/device-uuid/blob/master/docs/BROWSER_LIMITATIONS.md): Safari, Firefox, Brave, Tor behaviour
+
+## Examples
+
+- [Next.js client component](https://github.com/biggora/device-uuid/blob/master/examples/nextjs-client.tsx)
+- [Vite / vanilla TypeScript](https://github.com/biggora/device-uuid/blob/master/examples/vite-vanilla.ts)
+- [Node: parse a user-agent string](https://github.com/biggora/device-uuid/blob/master/examples/node-ua-parse.mjs)
+- [Browser script tag](https://github.com/biggora/device-uuid/blob/master/examples/browser-example.html)
+
+## Optional
+
+- [Changelog](https://github.com/biggora/device-uuid/blob/master/CHANGELOG.md)
+- [Live demo](https://biggora.github.io/device-uuid/)

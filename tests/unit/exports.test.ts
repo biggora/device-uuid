@@ -11,6 +11,7 @@ import DeviceUUIDDefault from '../../src';
 // Import from main index
 import {
   DeviceUUID,
+  getDeviceId,
   BOTS,
   VERSION_PATTERNS,
   DEFAULT_OPTIONS,
@@ -70,6 +71,10 @@ describe('Module Exports', () => {
     it('should export DeviceUUID class', () => {
       expect(DeviceUUID).toBeDefined();
       expect(typeof DeviceUUID).toBe('function');
+    });
+
+    it('should export getDeviceId function', () => {
+      expect(typeof getDeviceId).toBe('function');
     });
 
     it('should export BOTS constant', () => {

@@ -763,6 +763,9 @@ export class DeviceUUID {
    * Generate a UUID based on device characteristics
    * @param customData - Optional custom data to include in UUID generation
    * @returns UUID string in v4 format
+   * @remarks Browser-only: on Node/SSR the value is not tied to a real device. Use `getDeviceId()` for a safe `null` fallback.
+   * @example
+   * const uuid = new DeviceUUID().get();
    */
   public get(customData?: string): string {
     const du = this.parse();
@@ -805,6 +808,9 @@ export class DeviceUUID {
    * Generate a UUID asynchronously with advanced fingerprinting methods
    * @param options - Fingerprint options or preset name
    * @returns Promise resolving to UUID string
+   * @remarks Browser-only. Advanced fingerprinting is opt-in via preset or options.
+   * @example
+   * const uuid = await new DeviceUUID().getAsync('standard');
    */
   public async getAsync(
     options?: Partial<FingerprintOptions> | FingerprintPreset

@@ -1,11 +1,11 @@
 {
   "name": "device-uuid",
-  "description": "Fast browser device uuid generation library.",
+  "description": "Browser device fingerprint and UUID generator for JavaScript/TypeScript. Zero dependencies, sync and async API, opt-in canvas/WebGL/audio/font fingerprinting, user-agent parsing, bot detection.",
   "version": "3.0.8",
   "homepage": "https://github.com/biggora/device-uuid/",
   "repository": {
     "type": "git",
-    "url": "git://github.com/biggora/device-uuid.git"
+    "url": "git+https://github.com/biggora/device-uuid.git"
   },
   "license": "MIT",
   "publishConfig": {
@@ -23,12 +23,22 @@
     }
   ],
   "keywords": [
-    "useragent",
-    "browser",
-    "device",
-    "uuid",
+    "device-uuid",
+    "device-id",
+    "device-fingerprint",
+    "browser-fingerprint",
     "fingerprint",
-    "typescript"
+    "fingerprinting",
+    "uuid",
+    "user-agent",
+    "useragent",
+    "device-detection",
+    "bot-detection",
+    "canvas-fingerprint",
+    "webgl",
+    "visitor-id",
+    "typescript",
+    "browser"
   ],
   "type": "module",
   "main": "./dist/index.cjs",
@@ -50,11 +60,16 @@
   "files": [
     "dist",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "llms.txt",
+    "docs/API.md",
+    "docs/BROWSER_LIMITATIONS.md",
+    "docs/USAGE-FOR-AGENTS.md"
   ],
   "scripts": {
     "build": "tsup && node scripts/cjs-interop.mjs",
     "build:pages": "npm run build && node scripts/build-pages.mjs",
+    "sync:github": "node scripts/sync-github-meta.mjs",
     "build:watch": "tsup --watch",
     "dev": "tsup --watch",
     "typecheck": "tsc --noEmit",
@@ -104,5 +119,8 @@
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.2"
+  },
+  "bugs": {
+    "url": "https://github.com/biggora/device-uuid/issues"
   }
 }

@@ -9,6 +9,11 @@ Fast browser device UUID generation library with comprehensive device detection 
 
 [DeviceUUID Demo](https://biggora.github.io/device-uuid/)
 
+**Use it for:** an anonymous browser/device identifier (analytics, rate limiting, fraud signals) and user-agent parsing with bot detection.
+**Do not use it for:** authentication, server-side device identification (it reads browser APIs), or identifying a specific person.
+
+AI agents: see [`llms.txt`](./llms.txt) and the [usage guide](./docs/USAGE-FOR-AGENTS.md).
+
 ## Features
 
 - 🚀 Zero runtime dependencies
@@ -30,6 +35,14 @@ npm install device-uuid
 ```
 
 ## Quick Start
+
+### Safe one-liner (works in shared client/server code)
+
+```typescript
+import { getDeviceId } from 'device-uuid';
+
+const id = await getDeviceId('standard'); // string in a browser, null on Node/SSR
+```
 
 ### Node.js / Module Bundlers
 
@@ -406,6 +419,20 @@ import type {
   FingerprintFeature,
 } from 'device-uuid';
 ```
+
+## Server-side rendering (SSR)
+
+`get()`, `getAsync()` and `getDetailedAsync()` are meant for the browser: on Node/SSR they return a value that is not tied to a real device. Call them from client code (`'use client'` + `useEffect`), or use `getDeviceId()`, which returns `null` outside a browser. `parse(userAgent)` works on the server when you pass the request's `User-Agent`.
+
+## Compared with FingerprintJS
+
+| | device-uuid | FingerprintJS (open source) |
+| --- | --- | --- |
+| Runtime dependencies | none | none |
+| Output | UUID string, parsed UA info, per-component details | visitor ID, components |
+| Advanced fingerprinting | opt-in presets | on by default |
+| Bot / device-type detection | built in | separate offering |
+| Server-side identification | no | no (needs a paid service) |
 
 ## Bundle Sizes
 

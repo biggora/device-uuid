@@ -1,5 +1,5 @@
 /**
- * device-uuid v2.0.0
+ * device-uuid
  * Fast browser device UUID generation library
  *
  * @author Alexey Gordeyev
@@ -8,6 +8,7 @@
 
 // Export main class
 export { DeviceUUID } from './core/DeviceUUID';
+export { getDeviceId } from './core/getDeviceId';
 
 // Export types for TypeScript consumers
 export type {

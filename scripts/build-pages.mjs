@@ -26,5 +26,6 @@ await cp(demoDir, pagesDir, { recursive: true });
 await mkdir(assetsDir, { recursive: true });
 await copyFile(bundlePath, resolve(assetsDir, 'index.browser.min.js'));
 await writeFile(resolve(pagesDir, '.nojekyll'), '');
+await copyFile(resolve(projectRoot, 'llms.txt'), resolve(pagesDir, 'llms.txt'));
 
 console.log('GitHub Pages artifact staged in dist/pages');

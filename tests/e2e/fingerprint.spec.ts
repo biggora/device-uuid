@@ -273,15 +273,38 @@ test.describe('DeviceUUID - Performance', () => {
   });
 
   test('should complete sync fingerprint quickly', async ({ page }) => {
-    const startTime = Date.now();
-    await page.evaluate(() => {
+    const result = await page.evaluate(() => {
       const DeviceUUIDClass = (window as any).DeviceUUID;
+      const startTime = performance.now();
       const du = new DeviceUUIDClass();
-      return du.get();
+      const uuid = du.get();
+      return { duration: performance.now() - startTime, uuid };
     });
-    const duration = Date.now() - startTime;
+
+    expect(result.uuid).toBeTruthy();
     // Sync should be very fast (< 100ms)
-    expect(duration).toBeLessThan(100);
+    expect(result.duration).toBeLessThan(100);
+  });
+
+  test('should keep repeated sync fingerprints within the performance budget', async ({ page }) => {
+    const result = await page.evaluate(() => {
+      const DeviceUUIDClass = (window as any).DeviceUUID;
+      const durations: number[] = [];
+      const uuids: string[] = [];
+
+      for (let i = 0; i < 10; i++) {
+        const startTime = performance.now();
+        const du = new DeviceUUIDClass();
+        uuids.push(du.get());
+        durations.push(performance.now() - startTime);
+      }
+
+      return { durations, uuids };
+    });
+
+    expect(result.durations).toHaveLength(10);
+    expect(result.uuids.every(Boolean)).toBe(true);
+    expect(Math.max(...result.durations)).toBeLessThan(100);
   });
 
   test('should complete async fingerprint in reasonable time', async ({ page }) => {

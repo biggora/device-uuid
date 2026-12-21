@@ -1,7 +1,7 @@
 {
   "name": "device-uuid",
   "description": "Browser device fingerprint and UUID generator for JavaScript/TypeScript. Zero dependencies, sync and async API, opt-in canvas/WebGL/audio/font fingerprinting, user-agent parsing, bot detection.",
-  "version": "3.1.1",
+  "version": "3.1.2",
   "homepage": "https://github.com/biggora/device-uuid/",
   "repository": {
     "type": "git",
